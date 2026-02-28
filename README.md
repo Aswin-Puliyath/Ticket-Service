@@ -3,7 +3,9 @@
 ## Prerequisites
 
 - Node.js 18+ and npm
+- Python 3.10+
 - Docker and Docker Compose
+-
 
 ## Setup Instructions
 
@@ -29,8 +31,17 @@ npm install
 ```bash
 npm run seed
 ```
+### 4. Create virtual environment:
+python -m venv venv
 
-### 4. Start Application
+### 5. Activate it:
+source venv/bin/activate  (Mac/Linux)
+venv\Scripts\activate     (Windows)
+
+### 6. Install dependencies:
+pip install -r requirements.txt
+
+### 7. Start Application
 
 ```bash
 npm run dev
